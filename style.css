@@ -15,13 +15,16 @@ body {
 header {
   margin-bottom: 52px;
 }
-h1 {
+.block {
   width: 100%;
+  max-width: 290px;
   font-size: 80px;
   padding: 61px 0 45px 0;
 }
-.logo {
+.block a {
   text-decoration: none;
+}
+.logo {
   color: #4bcaff;
 }
 .color-logo {
